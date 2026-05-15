@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Flutter (with Groq key)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "toolArgs": [
+        "--dart-define=GROQ_API_KEY=YOUR_GROQ_API_KEY_HERE"
+      ]
+    }
+  ]
+}
